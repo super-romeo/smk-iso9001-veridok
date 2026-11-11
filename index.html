@@ -8,6 +8,10 @@
 <meta name="description" content="Комплект документов СМК под вашу деятельность: руководство по качеству, политика, процедуры и формы записей по ГОСТ Р ИСО 9001.">
 <link rel="icon" href="favicon.svg">
 <link rel="stylesheet" href="style.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="variant.css">
 <script src="smoke.js" defer></script>
 <!-- faq-jsonld:start -->
 <script type="application/ld+json">
@@ -70,38 +74,68 @@
 </head>
 <body>
 
-<header><div class="wrap">
-  <div class="logo"><a href="index.html" data-ev="click_logo_home">Документы СМК</a></div>
-  <nav class="top"><a href="#chto" data-ev="click_nav_chto">Что вы получаете</a><a href="price.html" data-ev="click_nav_cena">Цена</a><a href="#primer" data-ev="click_nav_primer">Пример</a><a href="#start" data-ev="click_nav_start">Начать</a></nav>
+<header><div class="shell">
+  <a class="home" href="index.html" data-ev="click_logo_home">Документы СМК</a>
+  <nav><a href="#chto" data-ev="click_nav_chto">Что вы получаете</a><a href="price.html" data-ev="click_nav_cena">Цена</a><a href="#primer" data-ev="click_nav_primer">Пример</a><a href="#start" data-ev="click_nav_start">Начать</a></nav>
 </div></header>
 
-<div class="wrap">
-  <div class="hero">
-    <h1>Документы СМК по ГОСТ Р ИСО 9001 под вашу фирму — по одной анкете</h1>
-    <p class="sub">Ответьте на анкету — получите руководство по качеству, политику, процедуры и формы записей в Word.</p>
-    <a class="cta" href="price.html" data-ev="cta_click">Посмотреть тарифы</a>
-    <p class="cta-note">Ранний доступ · Оплата на этой странице пока не принимается</p>
-  </div>
+<main class="shell">
+  <section class="split">
+    <div class="stack">
+      <p class="meta rise"><span class="dot"></span> малые предприятия до 100 человек</p>
+      <h1 class="rise" style="--i:1">Документы СМК по ГОСТ Р ИСО 9001 под вашу фирму&nbsp;<span class="soft">— по одной анкете</span></h1>
+      <p class="rise" style="--i:2">Ответьте на анкету — получите руководство по качеству, политику, процедуры и формы записей в Word.</p>
+      <a class="button rise" style="--i:3" href="price.html" data-ev="cta_click">Посмотреть тарифы</a>
+      <p class="meta rise" style="--i:4">Ранний доступ · Оплата на этой странице пока не принимается</p>
+    </div>
+    <figure class="window rise" style="--i:2"><svg aria-hidden="true" focusable="false" class="shot" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800"><rect width="1200" height="800" fill="#eef2f7" /><rect x="80" y="70" width="1040" height="660" rx="24" fill="#ffffff" stroke="#dde2ea" stroke-width="3" /><text x="120" y="150" font-size="40" fill="#0a1524" font-weight="600">Документы СМК</text><line x1="120" y1="190" x2="1080" y2="190" stroke="#dde2ea" stroke-width="3" /><rect x="120" y="240" width="48" height="48" rx="10" fill="#12397a" stroke="#dde2ea" stroke-width="2" /><text x="190" y="274" font-size="30" fill="#0a1524">Анкета</text><rect x="120" y="350" width="48" height="48" rx="10" fill="#dfe8f7" stroke="#dde2ea" stroke-width="2" /><text x="190" y="384" font-size="30" fill="#0a1524">Руководство по качеству</text><rect x="120" y="460" width="48" height="48" rx="10" fill="#dfe8f7" stroke="#dde2ea" stroke-width="2" /><text x="190" y="494" font-size="30" fill="#0a1524">Процедуры и записи</text><rect x="120" y="570" width="48" height="48" rx="10" fill="#dfe8f7" stroke="#dde2ea" stroke-width="2" /><text x="190" y="604" font-size="30" fill="#0a1524">К аудиту</text><rect x="760" y="240" width="340" height="430" rx="20" fill="#dfe8f7" /><rect x="800" y="400" width="44" height="220" rx="8" fill="#12397a" stroke="#dde2ea" stroke-width="2" /><rect x="870" y="480" width="44" height="140" rx="8" fill="#b9c3d2" stroke="#dde2ea" stroke-width="2" /><rect x="940" y="360" width="44" height="260" rx="8" fill="#ffffff" stroke="#dde2ea" stroke-width="2" /><rect x="1010" y="520" width="44" height="100" rx="8" fill="#dde2ea" stroke="#dde2ea" stroke-width="2" /></svg></figure>
+    <dl class="facts">
+      <div><dt>Фирма</dt><dd>Малые предприятия</dd></div>
+      <div><dt>Документы</dt><dd>Руководство по качеству</dd></div>
+      <div><dt>Анкета</dt><dd>По ответам на анкету</dd></div>
+      <div><dt>Доступ</dt><dd>Ранний доступ</dd></div>
+    </dl>
+  </section>
 
   <section id="chto" data-view="features_view">
-    <h2>Что вы получаете</h2>
-    <div class="grid">
-      <div class="card"><b>Анкета</b><span>Вопросы о ваших процессах, продукции и людях.</span><br><a class="btn" href="price.html" data-ev="feature_anketa">Мне это нужно</a></div>
-      <div class="card"><b>Руководство по качеству</b><span>Область, процессы, ответственность — по разделам стандарта.</span><br><a class="btn" href="price.html" data-ev="feature_rukovodstvo">Мне это нужно</a></div>
-      <div class="card"><b>Процедуры и записи</b><span>Обязательная документированная информация и формы.</span><br><a class="btn" href="price.html" data-ev="feature_protsedury">Мне это нужно</a></div>
-      <div class="card"><b>К аудиту</b><span>Перечень документов и что показать аудитору.</span><br><a class="btn" href="price.html" data-ev="feature_audit">Мне это нужно</a></div>
+    <div class="stack"><h2>Что вы получаете</h2></div>
+    <div class="bento">
+      <article class="tile stack reveal">
+        <div class="art"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600"><rect width="800" height="600" fill="#eef2f7" /><rect x="56" y="48" width="688" height="504" rx="22" fill="#ffffff" stroke="#dde2ea" stroke-width="3" /><text x="96" y="120" font-size="32" fill="#0a1524" font-weight="600">Анкета</text><rect x="96" y="190" width="36" height="36" rx="8" fill="#12397a" /><rect x="160" y="196" width="420" height="24" rx="12" fill="#dde2ea" /><rect x="96" y="270" width="36" height="36" rx="8" fill="#b9c3d2" /><rect x="160" y="276" width="300" height="24" rx="12" fill="#dde2ea" /><rect x="96" y="350" width="36" height="36" rx="8" fill="#dde2ea" /><rect x="160" y="356" width="360" height="24" rx="12" fill="#dde2ea" /><rect x="96" y="430" width="36" height="36" rx="8" fill="#dfe8f7" /><rect x="160" y="436" width="220" height="24" rx="12" fill="#dde2ea" /></svg></div>
+        <h3>Анкета</h3><p>Вопросы о ваших процессах, продукции и людях.</p>
+        <a class="button quiet" href="price.html" data-ev="feature_anketa">Мне это нужно</a>
+      </article>
+      <article class="tile stack reveal">
+        <div class="art"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600"><rect width="800" height="600" fill="#eef2f7" /><rect x="56" y="48" width="688" height="504" rx="22" fill="#ffffff" stroke="#dde2ea" stroke-width="3" /><text x="96" y="120" font-size="32" fill="#0a1524" font-weight="600">Руководство по качеству</text><rect x="96" y="190" width="340" height="22" rx="11" fill="#dde2ea" /><rect x="96" y="260" width="260" height="22" rx="11" fill="#dde2ea" /><rect x="96" y="330" width="300" height="22" rx="11" fill="#dde2ea" /><rect x="96" y="400" width="180" height="22" rx="11" fill="#dde2ea" /><circle cx="600" cy="430" r="70" fill="#dfe8f7" stroke="#12397a" stroke-width="6" /><polyline points="560,430 590,462 646,400" fill="none" stroke="#12397a" stroke-width="8" /></svg></div>
+        <h3>Руководство по качеству</h3><p>Область, процессы, ответственность — по разделам стандарта.</p>
+        <a class="button quiet" href="price.html" data-ev="feature_rukovodstvo">Мне это нужно</a>
+      </article>
+      <article class="tile stack reveal">
+        <div class="art"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600"><rect width="800" height="600" fill="#eef2f7" /><text x="70" y="110" font-size="32" fill="#0a1524" font-weight="600">Процедуры и записи</text><rect x="70" y="170" width="260" height="360" rx="18" fill="#ffffff" stroke="#dde2ea" stroke-width="3" /><rect x="100" y="230" width="180" height="20" rx="10" fill="#dde2ea" /><rect x="100" y="300" width="140" height="20" rx="10" fill="#dde2ea" /><rect x="100" y="370" width="160" height="20" rx="10" fill="#dde2ea" /><rect x="470" y="170" width="260" height="360" rx="18" fill="#ffffff" stroke="#dde2ea" stroke-width="3" /><rect x="500" y="230" width="180" height="20" rx="10" fill="#dde2ea" /><rect x="500" y="300" width="140" height="20" rx="10" fill="#dde2ea" /><rect x="500" y="370" width="160" height="20" rx="10" fill="#dde2ea" /><rect x="350" y="330" width="80" height="16" fill="#12397a" /><polygon points="430,314 468,338 430,362" fill="#12397a" /></svg></div>
+        <h3>Процедуры и записи</h3><p>Обязательная документированная информация и формы.</p>
+        <a class="button quiet" href="price.html" data-ev="feature_protsedury">Мне это нужно</a>
+      </article>
+      <article class="tile stack reveal">
+        <div class="art"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600"><rect width="800" height="600" fill="#eef2f7" /><rect x="56" y="48" width="688" height="504" rx="22" fill="#ffffff" stroke="#dde2ea" stroke-width="3" /><text x="96" y="120" font-size="32" fill="#0a1524" font-weight="600">К аудиту</text><rect x="96" y="180" width="600" height="64" rx="32" fill="#12397a" stroke="#dde2ea" stroke-width="3" /><rect x="96" y="265" width="600" height="64" rx="32" fill="#dfe8f7" stroke="#dde2ea" stroke-width="3" /><rect x="96" y="350" width="600" height="64" rx="32" fill="#ffffff" stroke="#dde2ea" stroke-width="3" /><rect x="96" y="435" width="600" height="64" rx="32" fill="#dfe8f7" stroke="#dde2ea" stroke-width="3" /></svg></div>
+        <h3>К аудиту</h3><p>Перечень документов и что показать аудитору.</p>
+        <a class="button quiet" href="price.html" data-ev="feature_audit">Мне это нужно</a>
+      </article>
     </div>
   </section>
 
-  <section id="primer" data-view="example_view">
-    <h2>Пример (вымышленные данные)</h2>
-    <p class="fine">Небольшая монтажная фирма из Казани, 14 человек. Крупный заказчик включил в условия тендера наличие системы менеджмента качества по ГОСТ Р ИСО 9001. Директор за вечер отвечает на анкету: виды работ, поставщики, как принимают объекты, кто за что отвечает. Сервис собирает руководство по качеству, политику, процедуры управления документацией, несоответствиями и внутренними аудитами и формы записей с названиями фирмы. Директор правит две процедуры под себя и отдаёт комплект на сертификацию.</p>
-    <a class="cta" href="price.html" data-ev="click_cta_after_example">Посмотреть предложение</a>
+  <section id="primer" data-view="example_view" class="split flip">
+    <div class="stack">
+      <h2>Пример</h2>
+      <p>Небольшая монтажная фирма из Казани, 14 человек. Крупный заказчик включил в условия тендера наличие системы менеджмента качества по ГОСТ Р ИСО 9001. Директор за вечер отвечает на анкету: виды работ, поставщики, как принимают объекты, кто за что отвечает. Сервис собирает руководство по качеству, политику, процедуры управления документацией, несоответствиями и внутренними аудитами и формы записей с названиями фирмы. Директор правит две процедуры под себя и отдаёт комплект на сертификацию.</p>
+    <a class="button" href="price.html" data-ev="click_cta_after_example">Посмотреть предложение</a>
+    </div>
+<svg aria-hidden="true" focusable="false" class="shot reveal" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800"><rect width="1200" height="800" fill="#eef2f7" /><line x1="200" y1="150" x2="1000" y2="150" stroke="#dde2ea" stroke-width="6" /><circle cx="240" cy="150" r="22" fill="#ffffff" stroke="#12397a" stroke-width="6" /><text x="240" y="230" font-size="32" fill="#0a1524" font-weight="600" text-anchor="middle">Казани</text><circle cx="600" cy="150" r="22" fill="#ffffff" stroke="#12397a" stroke-width="6" /><text x="600" y="230" font-size="32" fill="#0a1524" font-weight="600" text-anchor="middle">процедуры</text><circle cx="960" cy="150" r="22" fill="#12397a" stroke="#12397a" stroke-width="6" /><text x="960" y="230" font-size="32" fill="#0a1524" font-weight="600" text-anchor="middle">анкету</text><rect x="120" y="300" width="960" height="420" rx="24" fill="#ffffff" stroke="#dde2ea" stroke-width="3" /><text x="170" y="380" font-size="36" fill="#0a1524" font-weight="600">на сертификацию</text><rect x="170" y="440" width="620" height="28" rx="14" fill="#12397a" /><rect x="170" y="500" width="480" height="28" rx="14" fill="#dde2ea" /><rect x="170" y="560" width="540" height="28" rx="14" fill="#b9c3d2" /><rect x="170" y="620" width="360" height="28" rx="14" fill="#dfe8f7" /></svg>
   </section>
 <!-- seo-tekst:start -->
-  <section id="opis">
-    <h2>Как это работает</h2>
-    <p>Малому предприятию систему менеджмента качества чаще всего требуют со стороны: крупный заказчик, тендер, отраслевой допуск или орган по сертификации. Обычно комплект документов заказывают у консультантов за десятки тысяч рублей или переписывают чужие шаблоны, которые не подходят к своей работе. Сервис собирает документы под ваши процессы по ответам на вопросы.</p>
+  <section id="opis" class="split flip">
+    <div class="stack"><h2>Как это работает</h2></div>
+    <div class="stack">
+      <p>Малому предприятию систему менеджмента качества чаще всего требуют со стороны: крупный заказчик, тендер, отраслевой допуск или орган по сертификации. Обычно комплект документов заказывают у консультантов за десятки тысяч рублей или переписывают чужие шаблоны, которые не подходят к своей работе. Сервис собирает документы под ваши процессы по ответам на вопросы.</p>
     <p>Порядок простой: вы отвечаете на анкету о деятельности — что производите или какие услуги оказываете, как работаете с поставщиками и заказчиками, кто за что отвечает. Ответы на частые вопросы — в разделе <a href="#faq" data-ev="click_opis_faq">вопросов и ответов</a>, оставить заявку можно <a href="#start" data-ev="click_opis_start">внизу страницы</a>.</p>
     <p>По ответам собирается руководство по качеству: область применения, процессы и их взаимодействие, ответственность и полномочия, разделы по требованиям ГОСТ Р ИСО 9001. Политика и цели в области качества пишутся словами вашей деятельности, а не общими фразами.</p>
     <p>В комплект входят процедуры, которые стандарт требует держать документированно или которые без них не проверить: управление документированной информацией, несоответствия и корректирующие действия, внутренние аудиты, анализ со стороны руководства, оценка поставщиков.</p>
@@ -114,33 +148,35 @@
     <p>Документы пишутся простым языком, без лишних пересказов стандарта: в каждой процедуре — кто делает, что делает, когда и какую запись оставляет. Такой документ сотрудники читают и применяют, а аудитор видит, что система работает, а не лежит в папке.</p>
     <p>Для начала достаточно ответить на анкету; документы можно дополнить, когда меняются процессы или после замечаний аудитора.</p>
     <p>Сервис готовит документы; сертификацию проводит аккредитованный орган, ответственность за внедрение системы остаётся за организацией.</p>
+    </div>
   </section>
   <section id="faq">
-    <h2>Вопросы и ответы</h2>
-    <h3>Какие документы входят в комплект?</h3>
-    <p>Руководство по качеству, политика и цели в области качества, процедуры управления документацией, несоответствиями, внутренними аудитами, анализом руководства и оценкой поставщиков, формы записей и перечень документов к аудиту.</p>
-    <h3>Это шаблон или документы под нас?</h3>
-    <p>Под вас: документы собираются по ответам на анкету о вашей деятельности, процессах и ответственности.</p>
-    <h3>Хватит ли комплекта для сертификации?</h3>
-    <p>Документы — основа; для сертификата нужно ещё работать по ним несколько месяцев и провести внутренний аудит и анализ руководства.</p>
-    <h3>В каком виде выдаются документы?</h3>
-    <p>В Word, их можно править.</p>
-    <h3>Можно ли отдать комплект нашему консультанту?</h3>
-    <p>Да, комплект можно передать консультанту или органу по сертификации на проверку.</p>
-    <h3>Можно ли воспользоваться уже сейчас?</h3>
-    <p>Пока нет. Сервис готовится, и мы проверяем, нужен ли он малым предприятиям.</p>
+    <div class="stack"><h2>Вопросы и ответы</h2></div>
+    <div class="rows">
+      <div class="split flip"><h3>Какие документы входят в комплект?</h3><p>Руководство по качеству, политика и цели в области качества, процедуры управления документацией, несоответствиями, внутренними аудитами, анализом руководства и оценкой поставщиков, формы записей и перечень документов к аудиту.</p></div>
+      <div class="split flip"><h3>Это шаблон или документы под нас?</h3><p>Под вас: документы собираются по ответам на анкету о вашей деятельности, процессах и ответственности.</p></div>
+      <div class="split flip"><h3>Хватит ли комплекта для сертификации?</h3><p>Документы — основа; для сертификата нужно ещё работать по ним несколько месяцев и провести внутренний аудит и анализ руководства.</p></div>
+      <div class="split flip"><h3>В каком виде выдаются документы?</h3><p>В Word, их можно править.</p></div>
+      <div class="split flip"><h3>Можно ли отдать комплект нашему консультанту?</h3><p>Да, комплект можно передать консультанту или органу по сертификации на проверку.</p></div>
+      <div class="split flip"><h3>Можно ли воспользоваться уже сейчас?</h3><p>Пока нет. Сервис готовится, и мы проверяем, нужен ли он малым предприятиям.</p></div>
+    </div>
   </section>
 <!-- seo-tekst:end -->
-  <section id="start" data-view="start_view">
-    <h2>Оставьте заявку</h2>
-    <p><label>Сколько человек в организации<br><select data-ev-focus="form_start" style="margin-top:6px;padding:8px;font-size:16px"><option value="">— выберите —</option><option>До 10</option><option>10–30</option><option>30–100</option><option>Больше 100</option></select></label></p>
-    <a class="cta" href="price.html" data-ev="form_submit_click">Начать</a>
+  <section id="start" data-view="start_view" class="split">
+    <div class="stack">
+      <h2>Оставьте заявку</h2>
+    </div>
+    <div class="tile stack">
+      <label>Сколько человек в организации<select data-ev-focus="form_start"><option value="">— выберите —</option><option>До 10</option><option>10–30</option><option>30–100</option><option>Больше 100</option></select></label>
+      <a class="button" href="price.html" data-ev="form_submit_click">Начать</a>
+    </div>
   </section>
-</div>
+</main>
 
-<footer><div class="wrap">
+<footer><div class="shell">
+  <p><b>Документы СМК</b></p>
   <p>Оператор: ИП Гудев Роман, ИНН 615007167949 &middot; <a href="privacy.html" data-ev="click_legal_privacy">Политика обработки персональных данных</a></p>
-  <p class="muted">Сервис готовит документы; сертификацию проводит аккредитованный орган, ответственность за внедрение остаётся за организацией.</p>
+  <p>Сервис готовит документы; сертификацию проводит аккредитованный орган, ответственность за внедрение остаётся за организацией.</p>
 </div></footer>
 
 </body>
